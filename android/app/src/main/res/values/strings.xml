@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">TallerPuentePoli</string>
+    <string name="saludo">Hola desde Android</string>
 </resources>
